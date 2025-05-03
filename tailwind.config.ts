@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -61,6 +62,21 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
+				},
+				wheat: {
+					light: '#FAF7F0',
+					DEFAULT: '#E3CA72',
+					dark: '#C4A43D'
+				},
+				earth: {
+					light: '#8B7355',
+					DEFAULT: '#5A3921',
+					dark: '#2C1E12'
+				},
+				olive: {
+					light: '#9CB071',
+					DEFAULT: '#6B8E23',
+					dark: '#4A6118'
 				}
 			},
 			borderRadius: {
@@ -89,6 +105,9 @@ export default {
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
 				'accordion-up': 'accordion-up 0.2s ease-out'
+			},
+			fontFamily: {
+				sans: ['Nunito Sans', 'sans-serif'],
 			}
 		}
 	},

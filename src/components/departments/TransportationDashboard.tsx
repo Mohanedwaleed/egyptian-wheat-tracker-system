@@ -1,8 +1,7 @@
-
 import React from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { BarChart, LineChart, MapPin } from 'recharts';
+import { BarChart, LineChart } from 'recharts';
 import { MapPin as MapIcon, Truck, Clock, ShieldCheck } from 'lucide-react';
 
 const activeShipments = [

@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { useAuth, UserRole } from '@/context/AuthContext';
 import { cn } from '@/lib/utils';
@@ -10,15 +9,12 @@ import {
   Box,
   Building,
   Factory,
-  FollowUp,
   Map,
   PieChart,
-  Production,
   Search,
   Settings,
   ShieldCheck,
   ShoppingCart,
-  Silo,
   Store,
   Truck,
   Users,
